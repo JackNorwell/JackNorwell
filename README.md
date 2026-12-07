@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @JackNorwell
-- 👀 I’m interested in becoming a Front End Web Developer.
-- 🌱 I’m currently learning HTML, CSS and JavaScript on Treehouse.
-- 💞️ I’m looking to collaborate on anything really...
-- 📫 How to reach me... Jak.norwell@gmail.com
+# Hi, I'm Jack Norwell
 
-<!---
-JackNorwell/JackNorwell is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Multiskilled Engineering Technician at UKRI (STFC), working on DUNE — the Deep Underground Neutrino Experiment. I build and commission detector frames: inspection, epoxy, precision assembly, and mentoring apprentices.
+
+I'm learning new skills — Python, MCP servers, and AI agents — to become a well-rounded engineer for the exciting times ahead in the technology industry.
+
+- 📫 Reach me: Jak.norwell@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/jack-norwell-13081b175
